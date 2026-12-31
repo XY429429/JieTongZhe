@@ -1,0 +1,172 @@
+{
+ "bg_far_act1": {
+  "w": 3072,
+  "h": 1280,
+  "ppu": 106.66666666666667,
+  "wrap": "repeat",
+  "pivot": [
+   0.5,
+   0.5
+  ]
+ },
+ "bg_far_act2": {
+  "w": 3072,
+  "h": 1280,
+  "ppu": 106.66666666666667,
+  "wrap": "repeat",
+  "pivot": [
+   0.5,
+   0.5
+  ]
+ },
+ "bg_mid_act1": {
+  "w": 3072,
+  "h": 1248,
+  "ppu": 104.0,
+  "wrap": "repeat",
+  "pivot": [
+   0.5,
+   0.5
+  ]
+ },
+ "bg_top_act1": {
+  "w": 3072,
+  "h": 1248,
+  "ppu": 104.0,
+  "wrap": "repeat",
+  "pivot": [
+   0.5,
+   0.5
+  ]
+ },
+ "bg_mid_act2": {
+  "w": 3072,
+  "h": 1248,
+  "ppu": 104.0,
+  "wrap": "repeat",
+  "pivot": [
+   0.5,
+   0.5
+  ]
+ },
+ "bg_roof_act2": {
+  "w": 3072,
+  "h": 1248,
+  "ppu": 104.0,
+  "wrap": "repeat",
+  "pivot": [
+   0.5,
+   0.5
+  ]
+ },
+ "bg_arena": {
+  "w": 1920,
+  "h": 1080,
+  "ppu": 100,
+  "wrap": "clamp",
+  "pivot": [
+   0.5,
+   0.5
+  ]
+ },
+ "title_art": {
+  "w": 1920,
+  "h": 1080,
+  "ppu": 100,
+  "wrap": "clamp",
+  "pivot": [
+   0.5,
+   0.5
+  ]
+ },
+ "story_1": {
+  "w": 1920,
+  "h": 1080,
+  "ppu": 100,
+  "wrap": "clamp",
+  "pivot": [
+   0.5,
+   0.5
+  ]
+ },
+ "story_2": {
+  "w": 1920,
+  "h": 1080,
+  "ppu": 100,
+  "wrap": "clamp",
+  "pivot": [
+   0.5,
+   0.5
+  ]
+ },
+ "story_3": {
+  "w": 1920,
+  "h": 1080,
+  "ppu": 100,
+  "wrap": "clamp",
+  "pivot": [
+   0.5,
+   0.5
+  ]
+ },
+ "story_4": {
+  "w": 1920,
+  "h": 1080,
+  "ppu": 100,
+  "wrap": "clamp",
+  "pivot": [
+   0.5,
+   0.5
+  ]
+ },
+ "story_5": {
+  "w": 1920,
+  "h": 1080,
+  "ppu": 100,
+  "wrap": "clamp",
+  "pivot": [
+   0.5,
+   0.5
+  ]
+ },
+ "story_tower": {
+  "w": 1920,
+  "h": 1080,
+  "ppu": 100,
+  "wrap": "clamp",
+  "pivot": [
+   0.5,
+   0.5
+  ]
+ },
+ "story_candy": {
+  "w": 1920,
+  "h": 1080,
+  "ppu": 100,
+  "wrap": "clamp",
+  "pivot": [
+   0.5,
+   0.5
+  ]
+ },
+ "story_return": {
+  "w": 1920,
+  "h": 1080,
+  "ppu": 100,
+  "wrap": "clamp",
+  "pivot": [
+   0.5,
+   0.5
+  ]
+ },
+ "story_dawn_city": {
+  "w": 1920,
+  "h": 1080,
+  "ppu": 100,
+  "wrap": "clamp",
+  "pivot": [
+   0.5,
+   0.5
+  ]
+ }
+}
