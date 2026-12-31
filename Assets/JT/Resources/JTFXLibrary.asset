@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d6a5763759024442bfe49c320edfbe2, type: 3}
+  m_Name: JTFXLibrary
+  m_EditorClassIdentifier: 
+  matAlpha: {fileID: 2100000, guid: 611f7bcdb264ec64ab7e4b2caee39771, type: 2}
+  matAdd: {fileID: 2100000, guid: 7f3fb727ebd69ef47b291c7322aa4e41, type: 2}
+  matDissolve: {fileID: 2100000, guid: f1abcbc1ee0c9dd49a843b5e10742948, type: 2}
+  soft: {fileID: 0}
+  ring: {fileID: 0}
+  crescent: {fileID: 0}
+  blob: {fileID: 0}
+  chip: {fileID: 0}
+  flash: {fileID: 0}
+  streak: {fileID: 0}
+  splats: []
