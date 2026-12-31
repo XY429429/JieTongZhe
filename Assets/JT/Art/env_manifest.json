@@ -1,0 +1,674 @@
+{
+ "ground_plank": {
+  "w": 256,
+  "h": 64,
+  "ppu": 128,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "repeat",
+  "sub": "Env",
+  "mesh": "full"
+ },
+ "ground_stone": {
+  "w": 256,
+  "h": 64,
+  "ppu": 128,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "repeat",
+  "sub": "Env",
+  "mesh": "full"
+ },
+ "ground_body": {
+  "w": 128,
+  "h": 192,
+  "ppu": 64,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "repeat",
+  "sub": "Env",
+  "mesh": "full"
+ },
+ "ground_body_stone": {
+  "w": 128,
+  "h": 192,
+  "ppu": 64,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "repeat",
+  "sub": "Env",
+  "mesh": "full"
+ },
+ "platform_beam": {
+  "w": 384,
+  "h": 51,
+  "ppu": 128,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "Env",
+  "mesh": "full",
+  "border": [
+   40,
+   0,
+   40,
+   0
+  ]
+ },
+ "crate": {
+  "w": 154,
+  "h": 154,
+  "ppu": 128,
+  "pivot": [
+   0.5,
+   0.0
+  ],
+  "wrap": "clamp",
+  "sub": "Env",
+  "mesh": "full"
+ },
+ "sign_hang": {
+  "w": 256,
+  "h": 371,
+  "ppu": 128,
+  "pivot": [
+   0.5,
+   0.06896551724137931
+  ],
+  "wrap": "clamp",
+  "sub": "Env",
+  "mesh": "full"
+ },
+ "sign_hang2": {
+  "w": 256,
+  "h": 371,
+  "ppu": 128,
+  "pivot": [
+   0.5,
+   0.06896551724137931
+  ],
+  "wrap": "clamp",
+  "sub": "Env",
+  "mesh": "full"
+ },
+ "gear": {
+  "w": 269,
+  "h": 269,
+  "ppu": 96,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "Env",
+  "mesh": "full"
+ },
+ "pendulum_rod": {
+  "w": 26,
+  "h": 730,
+  "ppu": 128,
+  "pivot": [
+   0.5,
+   0.9824561403508772
+  ],
+  "wrap": "clamp",
+  "sub": "Env",
+  "mesh": "full"
+ },
+ "pendulum_bob": {
+  "w": 230,
+  "h": 230,
+  "ppu": 128,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "Env",
+  "mesh": "full"
+ },
+ "fogwall": {
+  "w": 250,
+  "h": 461,
+  "ppu": 96,
+  "pivot": [
+   0.5,
+   0.0
+  ],
+  "wrap": "clamp",
+  "sub": "Env",
+  "mesh": "full"
+ },
+ "fogwall_glow": {
+  "w": 250,
+  "h": 461,
+  "ppu": 96,
+  "pivot": [
+   0.5,
+   0.0
+  ],
+  "wrap": "clamp",
+  "sub": "Env",
+  "mesh": "full"
+ },
+ "hidden_plank": {
+  "w": 384,
+  "h": 77,
+  "ppu": 128,
+  "pivot": [
+   0.5,
+   0.8333333333333334
+  ],
+  "wrap": "clamp",
+  "sub": "Env",
+  "mesh": "full",
+  "border": [
+   40,
+   0,
+   40,
+   0
+  ]
+ },
+ "shelf": {
+  "w": 435,
+  "h": 192,
+  "ppu": 128,
+  "pivot": [
+   0.5,
+   0.9333333333333332
+  ],
+  "wrap": "clamp",
+  "sub": "Env",
+  "mesh": "full"
+ },
+ "shard": {
+  "w": 96,
+  "h": 96,
+  "ppu": 160,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "Env",
+  "mesh": "full"
+ },
+ "glow_soft": {
+  "w": 115,
+  "h": 115,
+  "ppu": 96,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "Env",
+  "mesh": "full"
+ },
+ "firefly": {
+  "w": 102,
+  "h": 102,
+  "ppu": 128,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "Env",
+  "mesh": "full"
+ },
+ "bell_post": {
+  "w": 230,
+  "h": 384,
+  "ppu": 128,
+  "pivot": [
+   0.5,
+   0.0
+  ],
+  "wrap": "clamp",
+  "sub": "Env",
+  "mesh": "full"
+ },
+ "bell_body": {
+  "w": 128,
+  "h": 141,
+  "ppu": 128,
+  "pivot": [
+   0.5,
+   0.9090909090909091
+  ],
+  "wrap": "clamp",
+  "sub": "Env",
+  "mesh": "full"
+ },
+ "lantern_red": {
+  "w": 115,
+  "h": 166,
+  "ppu": 128,
+  "pivot": [
+   0.5,
+   1.0
+  ],
+  "wrap": "clamp",
+  "sub": "Env",
+  "mesh": "full"
+ },
+ "lantern_cyan": {
+  "w": 115,
+  "h": 166,
+  "ppu": 128,
+  "pivot": [
+   0.5,
+   1.0
+  ],
+  "wrap": "clamp",
+  "sub": "Env",
+  "mesh": "full"
+ },
+ "ui_lantern_body": {
+  "w": 190,
+  "h": 270,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_flame": {
+  "w": 92,
+  "h": 150,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.0
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_lantern_glow": {
+  "w": 165,
+  "h": 165,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_lantern_burn": {
+  "w": 190,
+  "h": 270,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_smoke": {
+  "w": 64,
+  "h": 64,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_seal": {
+  "w": 58,
+  "h": 58,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_seal_slot": {
+  "w": 58,
+  "h": 58,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_eye_open": {
+  "w": 96,
+  "h": 96,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_eye_closed": {
+  "w": 96,
+  "h": 96,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_ring": {
+  "w": 112,
+  "h": 112,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_coin": {
+  "w": 60,
+  "h": 60,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_inkline": {
+  "w": 760,
+  "h": 30,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_dot": {
+  "w": 30,
+  "h": 30,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_bell_node": {
+  "w": 34,
+  "h": 35,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_diamond": {
+  "w": 34,
+  "h": 34,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_boss_bg": {
+  "w": 360,
+  "h": 34,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full",
+  "border": [
+   24,
+   12,
+   24,
+   12
+  ]
+ },
+ "ui_boss_fill": {
+  "w": 348,
+  "h": 22,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_banner": {
+  "w": 300,
+  "h": 100,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full",
+  "border": [
+   44,
+   44,
+   44,
+   44
+  ]
+ },
+ "ui_panel": {
+  "w": 300,
+  "h": 100,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full",
+  "border": [
+   52,
+   52,
+   52,
+   52
+  ]
+ },
+ "ui_button": {
+  "w": 300,
+  "h": 100,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full",
+  "border": [
+   44,
+   44,
+   44,
+   44
+  ]
+ },
+ "ui_slider_bg": {
+  "w": 60,
+  "h": 60,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_slider_fill": {
+  "w": 60,
+  "h": 60,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_slider_knob": {
+  "w": 60,
+  "h": 60,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_vignette": {
+  "w": 256,
+  "h": 256,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_leftfade": {
+  "w": 256,
+  "h": 16,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_rays": {
+  "w": 512,
+  "h": 512,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_ripple": {
+  "w": 96,
+  "h": 96,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_inkblot": {
+  "w": 768,
+  "h": 512,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_splatter": {
+  "w": 512,
+  "h": 512,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_brush": {
+  "w": 1024,
+  "h": 64,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "UI",
+  "mesh": "full"
+ },
+ "ui_grain": {
+  "w": 384,
+  "h": 384,
+  "ppu": 100,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "repeat",
+  "sub": "UI",
+  "mesh": "full"
+ }
+}

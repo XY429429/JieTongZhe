@@ -1,0 +1,254 @@
+{
+ "boss_body": {
+  "w": 589,
+  "h": 512,
+  "ppu": 64,
+  "pivot": [
+   0.5,
+   0.0
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ },
+ "boss_head": {
+  "w": 243,
+  "h": 307,
+  "ppu": 64,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ },
+ "boss_crack": {
+  "w": 243,
+  "h": 307,
+  "ppu": 64,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ },
+ "boss_arm_up": {
+  "w": 90,
+  "h": 358,
+  "ppu": 64,
+  "pivot": [
+   0.5,
+   0.9464285714285715
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ },
+ "boss_arm_low": {
+  "w": 90,
+  "h": 371,
+  "ppu": 64,
+  "pivot": [
+   0.5,
+   0.9482758620689655
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ },
+ "boss_hand": {
+  "w": 218,
+  "h": 218,
+  "ppu": 64,
+  "pivot": [
+   0.5,
+   0.8823529411764706
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ },
+ "boss_hand_weak": {
+  "w": 218,
+  "h": 218,
+  "ppu": 64,
+  "pivot": [
+   0.5,
+   0.8823529411764706
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ },
+ "mask_small": {
+  "w": 154,
+  "h": 179,
+  "ppu": 128,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ },
+ "orb": {
+  "w": 96,
+  "h": 96,
+  "ppu": 96,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ },
+ "puppet": {
+  "w": 179,
+  "h": 256,
+  "ppu": 128,
+  "pivot": [
+   0.5,
+   0.0
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ },
+ "spike": {
+  "w": 102,
+  "h": 205,
+  "ppu": 64,
+  "pivot": [
+   0.5,
+   0.0
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ },
+ "mirror_wall": {
+  "w": 58,
+  "h": 384,
+  "ppu": 32,
+  "pivot": [
+   0.5,
+   0.0
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ },
+ "warn_circle": {
+  "w": 128,
+  "h": 128,
+  "ppu": 64,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ },
+ "warn_box": {
+  "w": 32,
+  "h": 32,
+  "ppu": 32,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ },
+ "boss_head_l": {
+  "w": 243,
+  "h": 307,
+  "ppu": 64,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ },
+ "boss_head_r": {
+  "w": 243,
+  "h": 307,
+  "ppu": 64,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ },
+ "shard_a": {
+  "w": 106,
+  "h": 106,
+  "ppu": 96,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ },
+ "shard_b": {
+  "w": 106,
+  "h": 106,
+  "ppu": 96,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ },
+ "shard_c": {
+  "w": 106,
+  "h": 106,
+  "ppu": 96,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ },
+ "mist_a": {
+  "w": 102,
+  "h": 77,
+  "ppu": 32,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ },
+ "mist_b": {
+  "w": 102,
+  "h": 77,
+  "ppu": 32,
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "wrap": "clamp",
+  "sub": "Boss",
+  "mesh": "full"
+ }
+}
